@@ -1,0 +1,9 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Exec=$HOME/foxy/foxy-loop.sh
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Name=Foxy Jumpscare
+Comment=Runs the Foxy jumpscare in the background continuously
